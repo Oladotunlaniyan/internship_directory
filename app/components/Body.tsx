@@ -1,4 +1,4 @@
-import { MapPin, DollarSign, Building } from 'lucide-react';
+import { MapPin, DollarSign, Building, Phone } from 'lucide-react';
 import { useState } from 'react';
 import { useInternData } from '~/hooks/useInternData';
 import InternshipHeader from '~/components/header';
@@ -30,6 +30,13 @@ const InternshipCard = ({ internship }: { internship: ProcessedFormData }) => {
             <MapPin className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
             <div>
               <div>{internship.location}</div>
+            </div>
+          </div>
+          
+          <div className="flex items-start text-sm text-gray-600">
+            <Phone className="h-4 w-4 mr-2 mt-0.5 flex-shrink-0" />
+            <div>
+              <div>{internship.phoneNumber}</div>
             </div>
           </div>
 
