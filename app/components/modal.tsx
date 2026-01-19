@@ -1,4 +1,4 @@
-import { MapPin, DollarSign, ExternalLink, Building, X } from 'lucide-react';
+import { MapPin, DollarSign, ExternalLink, Building, X, Phone } from 'lucide-react';
 import type { ProcessedFormData } from '~/lib/types';
 
 interface InternshipModalProps {
@@ -65,6 +65,17 @@ export const InternshipModal = ({ internship, onClose }: InternshipModalProps) =
                 <span className="font-medium">This is an unpaid internship</span>
               </div>
             </div>
+          )}
+          {internship.phoneNumber && (
+          <div className="bg-gray-50 rounded-lg p-4">
+            <div className="flex items-start text-gray-700">
+              <Phone className="h-5 w-5 mr-3 mt-0.5 flex-shrink-0 text-blue-600" />
+              <div>
+                <div className="font-medium mb-1">Student Contact</div>
+                <div className="text-gray-600">{internship.phoneNumber}</div>
+              </div>
+            </div>
+          </div>
           )}
 
           {/* Website link */}
